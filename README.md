@@ -1,6 +1,6 @@
 # Restaurant Ordering System - Backend API
 
-A simple Spring Boot REST API for a restaurant ordering system, designed for internship preparation.
+A simple Spring Boot REST API for a restaurant ordering system.
 
 ## Features
 
